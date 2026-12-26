@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects, Kanishq</title>
 <meta name="description" content="Four main projects as trading cards, plus six smaller ones.">
-<meta name="theme-color" content="#E3F0FF">
+<meta name="theme-color" content="#ECEEF1">
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/css/style.css">
 <script defer src="/assets/js/projects.js"></script>
@@ -17,6 +17,11 @@
  <a href="/projects" aria-current="page">Projects</a>
  <a href="/blog">Blog</a>
  <a href="/about">About</a>
+ <div class="social">
+  <a href="https://github.com/kanisakhpara-devs"><img src="/assets/img/github.svg" alt="GitHub"></a>
+  <a href="https://www.instagram.com/kanisakhpara/"><img src="/assets/img/instagram.svg" alt="Instagram"></a>
+  <a href="mailto:kanisakhpara@gmail.com"><img src="/assets/img/email.svg" alt="Email"></a>
+ </div>
 </nav>
 </header>
 <main>
@@ -26,38 +31,38 @@
  <div class="pack">
   <button type="button" id="open-pack" aria-label="Tear open the card pack">
    <svg viewBox="0 0 260 360" aria-hidden="true">
-    <g class="pack-body"><path d="M10 62 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 V338 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 Z" fill="#2F6BFF"/><path d="M10 150h240v108H10z" fill="#FF8A2A"/><text x="130" y="196">4 projects</text><text x="130" y="232">inside</text><text x="130" y="118" class="light">Kanishq</text><text x="130" y="304" class="light small">Tap to tear</text></g>
-    <g class="pack-top"><path d="M10 22 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 V62 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 Z" fill="#C6F135"/></g>
+    <g class="pack-body"><image href="/assets/img/card/pack-body.svg" width="260" height="360"/><text x="130" y="99" class="light">Kanishq</text><text x="130" y="273">4 projects inside</text><text x="130" y="312" class="light small">Tap to tear</text></g>
+    <g class="pack-top"><image href="/assets/img/card/pack-top.svg" width="260" height="72"/></g>
    </svg>
   </button>
   <button type="button" class="link" id="skip-pack">Skip the pack</button>
  </div>
- <p class="hint">Tap a card to flip it.</p>
+ <p class="hint"><span>Tap a card to flip it.</span> <button type="button" class="link" id="show-all" hidden>Show all cards</button></p>
  <ul class="cards">
   <li>
-   <button type="button" class="card blue">
-    <span class="face front"><span class="art"><img src="/assets/img/robot.svg" alt=""></span><span class="name">BossBotix</span><span class="line">A robotics team that did not plan on winning this much.</span><span class="status">Ongoing</span></span>
+   <button type="button" class="card navy">
+    <span class="face front"><span class="art"><img src="/assets/img/robot.svg" alt=""></span><span class="name">BossBotix</span><span class="line">A robotics team that did not plan on winning this much.</span><span class="foot"><span class="status">Ongoing</span><span class="no">1/4</span></span></span>
     <span class="face rear" aria-hidden="true"><span class="name">BossBotix</span><span class="stat"><b>12 of 12</b> qualifying matches won</span><span class="stat"><b>2</b> awards in our first season</span><span class="stat"><b>1st</b> of 26 in Mumbai qualifying</span><span class="stat"><b>1</b> new team we helped start</span></span>
    </button>
    <button type="button" class="btn read" aria-expanded="false" aria-controls="bossbotix">Full story</button>
   </li>
   <li>
    <button type="button" class="card orange">
-    <span class="face front"><span class="art"><img src="/assets/img/rock.svg" alt=""></span><span class="name">The Rock</span><span class="line">You talk to it, and it can call home. It has no screen.</span><span class="status">Building</span></span>
+    <span class="face front"><span class="art"><img src="/assets/img/rock.svg" alt=""></span><span class="name">The Rock</span><span class="line">You talk to it, and it can call home. It has no screen.</span><span class="foot"><span class="status">Building</span><span class="no">2/4</span></span></span>
     <span class="face rear" aria-hidden="true"><span class="name">The Rock</span><span class="stat"><b>0</b> screens</span><span class="stat"><b>5 to 12</b> the ages it is for</span><span class="stat"><b>2 of 2</b> signal and location tests passed</span><span class="stat"><b>1</b> fake battery, returned</span></span>
    </button>
    <button type="button" class="btn read" aria-expanded="false" aria-controls="the-rock">Full story</button>
   </li>
   <li>
-   <button type="button" class="card lime">
-    <span class="face front"><span class="art"><img src="/assets/img/heart.svg" alt=""></span><span class="name">Heart-rate necklace</span><span class="line">It notices when something is off, and checks on you.</span><span class="status">Planning</span></span>
+   <button type="button" class="card dust">
+    <span class="face front"><span class="art"><img src="/assets/img/heart.svg" alt=""></span><span class="name">Heart-rate necklace</span><span class="line">It notices when something is off, and checks on you.</span><span class="foot"><span class="status">Planning</span><span class="no">3/4</span></span></span>
     <span class="face rear" aria-hidden="true"><span class="name">Heart-rate necklace</span><span class="stat"><b>2</b> people building it</span><span class="stat"><b>3</b> things it should notice</span><span class="stat"><b>3</b> parts still to buy</span><span class="stat"><b>0</b> prototypes so far</span></span>
    </button>
    <button type="button" class="btn read" aria-expanded="false" aria-controls="necklace">Full story</button>
   </li>
   <li>
    <button type="button" class="card white">
-    <span class="face front"><span class="art"><img src="/assets/img/opia.svg" alt=""></span><span class="name">Opia</span><span class="line">Photos, pictures, video, music and PDFs in one free app.</span><span class="status">Done</span></span>
+    <span class="face front"><span class="art"><img src="/assets/img/opia.svg" alt=""></span><span class="name">Opia</span><span class="line">Photos, pictures, video, music and PDFs in one free app.</span><span class="foot"><span class="status">Done</span><span class="no">4/4</span></span></span>
     <span class="face rear" aria-hidden="true"><span class="name">Opia</span><span class="stat"><b>5</b> workspaces in one app</span><span class="stat"><b>₹0</b> what it costs</span><span class="stat"><b>0</b> accounts needed</span><span class="stat"><b>2</b> versions, Windows and Android</span></span>
    </button>
    <button type="button" class="btn read" aria-expanded="false" aria-controls="opia">Full story</button>
@@ -65,7 +70,7 @@
  </ul>
 </section>
 <article class="story" id="bossbotix" tabindex="-1">
-<div class="story-side blue"><img src="/assets/img/robot.svg" alt=""></div>
+<div class="story-side navy"><img src="/assets/img/robot.svg" alt=""></div>
 <div class="prose"><h2>BossBotix</h2>
 <p>BossBotix is FIRST Tech Challenge team #33829, from Don Bosco International School in Mumbai. I helped start it. I'm the Vice Captain, and this season I run construction.</p>
 <h3>What I actually do</h3><p>Last season I barely touched the robot. I ran our social media, spoke to the judges, and helped with demos and classes for younger kids. This season is different: I design parts, build mechanisms, run the build group, and fix whatever broke that day.</p>
@@ -85,7 +90,7 @@
 <a class="btn" href="mailto:kanisakhpara@gmail.com?subject=The%20Rock">Email me about The Rock</a></div></div>
 </article>
 <article class="story" id="necklace" tabindex="-1">
-<div class="story-side lime"><img src="/assets/img/heart.svg" alt=""></div>
+<div class="story-side dust"><img src="/assets/img/heart.svg" alt=""></div>
 <div class="prose"><h2>Heart-rate necklace</h2>
 <p>This one started as a school robotics club idea, and I liked it too much to let it end there. I'm building it with Rishi. The idea was mine, and I work on the electronics and the case.</p>
 <p>It's meant to notice when something might be wrong, whether that's danger, a health problem or stress, and check in with you through your phone.</p>

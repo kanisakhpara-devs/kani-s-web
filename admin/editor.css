@@ -10,11 +10,11 @@ input{width:100%;min-width:0;padding:11px 12px;font:inherit;color:inherit;backgr
 #post-list li{padding:14px 0;border-bottom:var(--line)}
 #post-list h2{font:inherit;letter-spacing:0}
 #post-list .link{padding:0;text-align:left;font-size:1.15rem}
-.tools{display:flex;flex-wrap:wrap;gap:6px;position:sticky;top:64px;z-index:2;padding:10px 0;background:var(--sky)}
+.tools{display:flex;flex-wrap:wrap;gap:6px;position:sticky;top:64px;z-index:2;padding:10px 0;background:var(--paper)}
 .tools button{padding:6px 10px;font:inherit;font-size:.95rem;color:inherit;background:#fff;border:3px solid var(--ink);cursor:pointer}
-.tools button:hover{background:var(--lime)}
+.tools button:hover{background:var(--dust)}
 #body{min-height:340px;padding:20px;border:var(--line);background:#fff}
-#message:not(:empty){padding:12px 16px;border:var(--line);background:var(--lime);font-weight:700;margin-bottom:20px}
-dialog{margin:auto;width:min(460px,100vw - 32px);padding:24px;color:inherit;background:var(--sky);border:var(--line);box-shadow:8px 8px 0 var(--ink)}
+#message:not(:empty){padding:12px 16px;border:var(--line);background:var(--dust);font-weight:700;margin-bottom:20px}
+dialog{margin:auto;width:min(460px,100vw - 32px);padding:24px;color:inherit;background:var(--paper);border:var(--line);box-shadow:8px 8px 0 var(--ink)}
 dialog::backdrop{background:#0008}
 dialog label{margin-top:0}

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><g stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"><path d="M128 40l26-14 12 22-26 14z" fill="#fff"/><circle cx="180" cy="22" r="13" fill="#C6F135"/>
-<path d="M62 96V66a38 38 0 0 1 76 0v30z" fill="#FF8A2A"/><circle cx="100" cy="66" r="19" fill="#fff"/><circle cx="100" cy="66" r="4"/>
-<path d="M50 92h100v22H50z" fill="#C6F135"/><path d="M24 112h152v42H24z" fill="#2F6BFF"/><path d="M8 124h16v22H8z" fill="#FF8A2A"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><g stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"><path d="M128 40l26-14 12 22-26 14z" fill="#fff"/><circle cx="180" cy="22" r="13" fill="#A9BDD6"/>
+<path d="M62 96V66a38 38 0 0 1 76 0v30z" fill="#F26A2E"/><circle cx="100" cy="66" r="19" fill="#fff"/><circle cx="100" cy="66" r="4"/>
+<path d="M50 92h100v22H50z" fill="#A9BDD6"/><path d="M24 112h152v42H24z" fill="#1E2A44"/><path d="M8 124h16v22H8z" fill="#F26A2E"/>
 <path d="M66 121h68v24H66z" fill="#fff"/><text x="100" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="19" stroke="none">33829</text>
 <circle cx="48" cy="162" r="25" fill="#fff"/><path d="M36 150l24 24M48 143l19 19M29 162l19 19" stroke-width="5"/><circle cx="152" cy="162" r="25" fill="#fff"/><path d="M164 150l-24 24M152 143l-19 19M171 162l-19 19" stroke-width="5"/></g></svg>
