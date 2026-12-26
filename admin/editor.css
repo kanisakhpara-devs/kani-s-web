@@ -1,19 +1,20 @@
 /* only what the editor adds to assets/css/style.css */
-button{padding:10px 18px}
-.plain{background:none;color:var(--link);text-decoration:underline;padding:4px 0;font-weight:400}
-header .plain{margin-left:auto}
-form{display:block}
-label,.label{display:block;font-weight:700;margin:18px 0 6px}
-input{border-right:1px solid var(--edge);width:100%}
-.help{color:var(--soft);font-size:.95rem;margin-top:4px}
-.row{display:flex;gap:14px;align-items:center}
-.end{justify-content:flex-end;margin-top:20px}
-.tools{display:flex;flex-wrap:wrap;gap:6px;position:sticky;top:46px;z-index:2;padding:10px 0;background:#18225a}
-.tools button{font-weight:400;padding:5px 10px;background:var(--field);color:#fff;border:1px solid var(--edge)}
-.tools button:hover{background:var(--bar)}
-#body{min-height:320px;padding:18px;border:1px solid var(--edge);background:#18225a}
-#body img{cursor:default}
-#message:not(:empty){padding:12px 14px;border:1px solid #ffe9b0;margin-bottom:16px}
-dialog{margin:auto;width:min(440px,calc(100vw - 32px));padding:22px;background:var(--box);color:#fff;border:1px solid var(--edge)}
-dialog::backdrop{background:#080d28b3}
+.top .link{margin-left:auto;padding-inline:20px}
+label,.label{display:block;font-weight:700;margin:20px 0 6px}
+input{width:100%;min-width:0;padding:11px 12px;font:inherit;color:inherit;background:#fff;border:var(--line);border-radius:0}
+.row{display:flex;gap:18px;align-items:center}
+.row .btn{white-space:nowrap}
+.end{justify-content:flex-end;margin-top:24px}
+#new{margin-top:22px}
+#post-list{list-style:none;padding:0;margin-top:26px;border-top:var(--line)}
+#post-list li{padding:14px 0;border-bottom:var(--line)}
+#post-list h2{font:inherit;letter-spacing:0}
+#post-list .link{padding:0;text-align:left;font-size:1.15rem}
+.tools{display:flex;flex-wrap:wrap;gap:6px;position:sticky;top:64px;z-index:2;padding:10px 0;background:var(--sky)}
+.tools button{padding:6px 10px;font:inherit;font-size:.95rem;color:inherit;background:#fff;border:3px solid var(--ink);cursor:pointer}
+.tools button:hover{background:var(--lime)}
+#body{min-height:340px;padding:20px;border:var(--line);background:#fff}
+#message:not(:empty){padding:12px 16px;border:var(--line);background:var(--lime);font-weight:700;margin-bottom:20px}
+dialog{margin:auto;width:min(460px,100vw - 32px);padding:24px;color:inherit;background:var(--sky);border:var(--line);box-shadow:8px 8px 0 var(--ink)}
+dialog::backdrop{background:#0008}
 dialog label{margin-top:0}

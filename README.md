@@ -6,26 +6,26 @@ Plain HTML, CSS and JavaScript with no build step, made to run on Cloudflare Wor
 
 | Path | What it is |
 |---|---|
-| `index.html` | Home page: the search box and the star web |
-| `projects.html`, `blog.html`, `awards.html`, `sponsor.html`, `about.html`, `contact.html` | The menu pages |
-| `bossbotix.html`, `necklace.html`, `the-rock.html`, `opia.html` | Project pages |
+| `index.html`, `projects.html`, `blog.html`, `about.html` | The four pages |
 | `post.html` | Shows one blog post |
 | `404.html` | Shown for any address that doesn't exist |
 | `admin/` | The blog editor |
 | `worker/index.js` | The editor's back end: signing in, cleaning posts, saving to GitHub |
-| `assets/js/data.js` | Projects and topics. Edit the lists marked `EDIT ME`; the browser console warns if a topic gives the wrong message |
-| `assets/js/web.js` | The star web and search |
-| `assets/js/stars.js` | The faint moving stars behind every page |
+| `assets/css/style.css` | All styling. The colours are at the top under `:root` |
+| `assets/js/home.js` | The draggable stickers |
+| `assets/js/projects.js` | The card pack, the flipping cards and the full stories |
+| `assets/js/blog.js` | The post list and single posts |
+| `assets/img/*.svg` | The project drawings |
 | `assets/data/posts.json` | Every blog post |
 | `assets/img/uploads/` | Images added through the editor |
 | `tools/local-github.mjs` | Pretends to be GitHub, for trying the editor on this computer |
 | `.assetsignore` | Files Cloudflare must never serve |
 
-Text on a page is edited directly in its HTML file. The menu is repeated in every page, so change it in all of them.
+Text is edited directly in the HTML files. In `projects.html`, each project has a card (front and back) and a story further down. The menu is repeated in every page, so change it in all of them.
 
 ## Before going online
 
-Search the folder for "To add" and fill in or remove each one. Keep `necklace.html` general until TIS confirms what can be public, and `the-rock.html` general until the trademark and design patent are filed.
+Search the folder for "To add" and fill in or remove each one. Keep the heart-rate necklace general until TIS confirms what can be public, and keep The Rock general until the trademark and design patent are filed.
 
 ## Running it on your computer
 
@@ -43,7 +43,7 @@ Open http://localhost:8787. The editor is at http://localhost:8787/admin, and th
 
 ## Putting it online
 
-1. In GitHub Desktop, add this folder and publish it as a **private** repository (this README mentions things that are not public yet). If the repository isn't called `kani-s-web`, change `GITHUB_REPO` in `wrangler.jsonc` to match.
+1. Push this folder to GitHub, and keep the repository **private** (this README mentions things that are not public yet). If the repository isn't called `kani-s-web`, change `GITHUB_REPO` in `wrangler.jsonc` to match.
 2. In Cloudflare, go to Workers and Pages, create a project from that repository, and name it `kanis-web`. Leave the build command empty and keep the deploy command `npx wrangler deploy`.
 3. On GitHub, make a fine-grained token for this repository only, with Contents set to Read and write. It expires, so set a reminder.
 4. In the Cloudflare project, open Settings, then Variables and Secrets, and add two secrets:

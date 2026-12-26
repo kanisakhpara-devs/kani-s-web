@@ -4,39 +4,41 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kanishq Sakhpara</title>
-<meta name="description" content="Search anything about Kanishq: robots, gadgets, software and a lot of nonsense.">
-<meta name="theme-color" content="#121a45">
-<link rel="icon" href="/assets/img/star.svg" type="image/svg+xml">
+<meta name="description" content="Kanishq builds robots, gadgets and apps.">
+<meta name="theme-color" content="#E3F0FF">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/css/style.css">
-<script defer src="/assets/js/stars.js"></script>
-<script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/web.js"></script>
+<script defer src="/assets/js/home.js"></script>
 </head>
-<body class="home">
-<canvas id="stars" aria-hidden="true"></canvas>
-<header>
+<body>
+<header class="top">
 <nav aria-label="Main">
- <a class="home-link" href="/">Kanishq</a>
- <a href="/projects.html">Projects</a>
- <a href="/blog.html">Blog</a>
- <a href="/awards.html">Awards and activities</a>
- <a href="/sponsor.html">Sponsor us</a>
- <a href="/about.html">About</a>
- <a href="/contact.html">Contact</a>
+ <a href="/" aria-current="page">Home</a>
+ <a href="/projects">Projects</a>
+ <a href="/blog">Blog</a>
+ <a href="/about">About</a>
 </nav>
 </header>
-<div id="view"><div id="web">
- <svg aria-hidden="true"></svg>
- <main>
-  <h1>Kanishq</h1>
-  <p>I build robots, gadgets and software, and I'm writing a novel.</p>
-  <form role="search">
-   <input id="q" type="search" list="all" autocomplete="off" placeholder="Search anything" aria-label="Search anything about Kanishq">
-   <button>Search</button>
-  </form>
-  <datalist id="all"></datalist>
-  <div id="results" aria-live="polite"></div>
- </main>
-</div></div>
+<main>
+<section class="hero">
+ <h1><span>Kanishq</span> <span>builds</span> <span>stuff</span></h1>
+ <a class="sticker s1" href="/projects#bossbotix"><img src="/assets/img/robot.svg" alt="BossBotix, a robot"></a>
+ <a class="sticker s2" href="/projects#the-rock"><img src="/assets/img/rock.svg" alt="The Rock, a talking rock"></a>
+ <a class="sticker s3" href="/projects#necklace"><img src="/assets/img/heart.svg" alt="Heart-rate necklace"></a>
+ <a class="sticker s4" href="/projects#opia"><img src="/assets/img/opia.svg" alt="Opia, an app"></a>
+</section>
+<section class="intro wrap">
+ <p class="big">I'm a student in Mumbai who makes robots, gadgets and apps, usually too many at once.</p>
+ <p class="actions"><a class="btn" href="/projects">Open the card pack</a> <a class="btn plain" href="/about">Who is this guy?</a></p>
+</section>
+<section class="wrap now">
+ <h2>Right now</h2>
+ <ul>
+  <li><img src="/assets/img/robot.svg" alt=""><p>This season's robot is driving, and we're busy finding out what breaks.</p></li>
+  <li><img src="/assets/img/rock.svg" alt=""><p>The Rock can get a signal and find itself on a map. Next, it needs a voice.</p></li>
+  <li><img src="/assets/img/heart.svg" alt=""><p>The necklace has some of its parts. Rishi and I are working towards the first prototype.</p></li>
+ </ul>
+</section>
+</main>
 </body>
 </html>

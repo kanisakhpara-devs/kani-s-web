@@ -93,7 +93,7 @@ async function api(request, env, url) {
 }
 
 /* ---------- posts ---------- */
-async function buildPost({ title, date, summary, words, body }) {
+async function buildPost({ title, date, summary, body }) {
   const line = (v, max) => String(v || "").replace(/\s+/g, " ").trim().slice(0, max);
   title = line(title, 140);
   if (!title) throw httpError(400, "Give the post a title.");
@@ -102,7 +102,7 @@ async function buildPost({ title, date, summary, words, body }) {
   const clean = await sanitize(String(body || ""));
   if (!clean.replace(/<(?!img)[^>]+>/g, "").trim()) throw httpError(400, "Write something in the post.");
   const id = (date + "-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "-")).slice(0, 70).replace(/-+$/, "");
-  return { id, date, title, summary: line(summary, 200), words: line(words, 300), body: clean, saved: Date.now() };
+  return { id, date, title, summary: line(summary, 200), body: clean, saved: Date.now() };
 }
 
 // Keep only blog formatting. Everything else, including scripts and styles, is dropped.

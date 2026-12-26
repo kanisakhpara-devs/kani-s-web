@@ -5,37 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Blog editor, Kanishq</title>
-<link rel="icon" href="/assets/img/star.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/css/style.css">
 <link rel="stylesheet" href="/admin/editor.css">
 <script defer src="/admin/editor.js"></script>
 </head>
-<body class="article">
-<header>
+<body>
+<header class="top">
 <nav aria-label="Editor">
- <a class="home-link" href="/">Kanishq</a>
- <button type="button" class="plain" id="logout" hidden>Sign out</button>
+ <a href="/">Website</a>
+ <button type="button" class="link" id="logout" hidden>Sign out</button>
 </nav>
 </header>
 <main>
+<div class="wrap narrow">
  <p id="message" role="status"></p>
 
  <section id="login" hidden>
   <h1>Blog editor</h1>
   <form id="login-form">
    <label for="secret">Your secret</label>
-   <div class="row"><input id="secret" type="password" autocomplete="current-password" required><button>Sign in</button></div>
+   <div class="row"><input id="secret" type="password" autocomplete="current-password" required><button class="btn">Sign in</button></div>
   </form>
  </section>
 
  <section id="posts" hidden>
   <h1>Posts</h1>
-  <button type="button" id="new">Write a post</button>
-  <ul class="list" id="post-list"></ul>
+  <button type="button" class="btn" id="new">Write a post</button>
+  <ul id="post-list"></ul>
  </section>
 
  <section id="write" hidden>
-  <button type="button" class="plain" id="back">Back to posts</button>
+  <button type="button" class="link" id="back">Back to posts</button>
   <form id="post-form">
    <label for="title">Title</label>
    <input id="title" maxlength="140" required>
@@ -43,25 +44,23 @@
    <input id="date" type="date" required>
    <label for="summary">One line about it</label>
    <input id="summary" maxlength="200">
-   <label for="words">Search words</label>
-   <input id="words" maxlength="300" aria-describedby="words-help">
-   <p class="help" id="words-help">Topics on the home page that should find this post, such as: robotics cad engineering</p>
    <span class="label" id="body-label">Post</span>
    <div class="tools" role="group" aria-label="Formatting">
     <button type="button" data-block="p">Text</button><button type="button" data-block="h2">Heading</button><button type="button" data-block="h3">Small heading</button><button type="button" data-cmd="bold"><b>Bold</b></button><button type="button" data-cmd="italic"><i>Italic</i></button><button type="button" data-cmd="underline"><u>Underline</u></button><button type="button" data-cmd="strikeThrough"><s>Strike</s></button><button type="button" data-cmd="insertUnorderedList">Bullets</button><button type="button" data-cmd="insertOrderedList">Numbers</button><button type="button" data-block="blockquote">Quote</button><button type="button" data-block="pre">Code</button><button type="button" id="link">Link</button><button type="button" id="image">Image</button><button type="button" data-cmd="insertHorizontalRule">Line</button><button type="button" id="clear">Clear formatting</button><button type="button" data-cmd="undo">Undo</button><button type="button" data-cmd="redo">Redo</button>
    </div>
    <div id="body" class="prose" contenteditable="true" role="textbox" aria-multiline="true" aria-labelledby="body-label"></div>
    <input type="file" id="file" accept="image/*" hidden>
-   <div class="row end"><button type="button" class="plain" id="remove">Delete post</button><button id="save">Publish post</button></div>
+   <div class="row end"><button type="button" class="link" id="remove">Delete post</button><button class="btn" id="save">Publish post</button></div>
   </form>
  </section>
+</div>
 </main>
 
 <dialog id="ask">
  <form method="dialog">
   <label for="answer" id="ask-label"></label>
   <input id="answer">
-  <div class="row end"><button value="" class="plain" formnovalidate>Cancel</button><button value="ok" id="ask-ok">OK</button></div>
+  <div class="row end"><button value="" class="link" formnovalidate>Cancel</button><button value="ok" class="btn" id="ask-ok">OK</button></div>
  </form>
 </dialog>
 </body>

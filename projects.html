@@ -4,31 +4,117 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects, Kanishq</title>
-<meta name="description" content="Everything Kanishq is working on, finished or not.">
-<meta name="theme-color" content="#121a45">
-<link rel="icon" href="/assets/img/star.svg" type="image/svg+xml">
+<meta name="description" content="Four main projects as trading cards, plus six smaller ones.">
+<meta name="theme-color" content="#E3F0FF">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/css/style.css">
-<script defer src="/assets/js/stars.js"></script>
+<script defer src="/assets/js/projects.js"></script>
 </head>
-<body class="article">
-<canvas id="stars" aria-hidden="true"></canvas>
-<header>
+<body>
+<header class="top">
 <nav aria-label="Main">
- <a class="home-link" href="/">Kanishq</a>
- <a href="/projects.html" aria-current="page">Projects</a>
- <a href="/blog.html">Blog</a>
- <a href="/awards.html">Awards and activities</a>
- <a href="/sponsor.html">Sponsor us</a>
- <a href="/about.html">About</a>
- <a href="/contact.html">Contact</a>
+ <a href="/">Home</a>
+ <a href="/projects" aria-current="page">Projects</a>
+ <a href="/blog">Blog</a>
+ <a href="/about">About</a>
 </nav>
 </header>
 <main>
+<div class="wrap">
 <h1>Projects</h1>
-<p>Everything I'm working on, finished or not. The ones with links have their own page.</p>
-<ul class="list"></ul>
-<script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/projects.js"></script>
+<section id="deck" aria-label="Main projects">
+ <div class="pack">
+  <button type="button" id="open-pack" aria-label="Tear open the card pack">
+   <svg viewBox="0 0 260 360" aria-hidden="true">
+    <g class="pack-body"><path d="M10 62 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 l10 6 l10 -6 V338 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 l-10 12 l-10 -12 Z" fill="#2F6BFF"/><path d="M10 150h240v108H10z" fill="#FF8A2A"/><text x="130" y="196">4 projects</text><text x="130" y="232">inside</text><text x="130" y="118" class="light">Kanishq</text><text x="130" y="304" class="light small">Tap to tear</text></g>
+    <g class="pack-top"><path d="M10 22 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 l10 -12 l10 12 V62 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 l-10 6 l-10 -6 Z" fill="#C6F135"/></g>
+   </svg>
+  </button>
+  <button type="button" class="link" id="skip-pack">Skip the pack</button>
+ </div>
+ <p class="hint">Tap a card to flip it.</p>
+ <ul class="cards">
+  <li>
+   <button type="button" class="card blue">
+    <span class="face front"><span class="art"><img src="/assets/img/robot.svg" alt=""></span><span class="name">BossBotix</span><span class="line">A robotics team that did not plan on winning this much.</span><span class="status">Ongoing</span></span>
+    <span class="face rear" aria-hidden="true"><span class="name">BossBotix</span><span class="stat"><b>12 of 12</b> qualifying matches won</span><span class="stat"><b>2</b> awards in our first season</span><span class="stat"><b>1st</b> of 26 in Mumbai qualifying</span><span class="stat"><b>1</b> new team we helped start</span></span>
+   </button>
+   <button type="button" class="btn read" aria-expanded="false" aria-controls="bossbotix">Full story</button>
+  </li>
+  <li>
+   <button type="button" class="card orange">
+    <span class="face front"><span class="art"><img src="/assets/img/rock.svg" alt=""></span><span class="name">The Rock</span><span class="line">You talk to it, and it can call home. It has no screen.</span><span class="status">Building</span></span>
+    <span class="face rear" aria-hidden="true"><span class="name">The Rock</span><span class="stat"><b>0</b> screens</span><span class="stat"><b>5 to 12</b> the ages it is for</span><span class="stat"><b>2 of 2</b> signal and location tests passed</span><span class="stat"><b>1</b> fake battery, returned</span></span>
+   </button>
+   <button type="button" class="btn read" aria-expanded="false" aria-controls="the-rock">Full story</button>
+  </li>
+  <li>
+   <button type="button" class="card lime">
+    <span class="face front"><span class="art"><img src="/assets/img/heart.svg" alt=""></span><span class="name">Heart-rate necklace</span><span class="line">It notices when something is off, and checks on you.</span><span class="status">Planning</span></span>
+    <span class="face rear" aria-hidden="true"><span class="name">Heart-rate necklace</span><span class="stat"><b>2</b> people building it</span><span class="stat"><b>3</b> things it should notice</span><span class="stat"><b>3</b> parts still to buy</span><span class="stat"><b>0</b> prototypes so far</span></span>
+   </button>
+   <button type="button" class="btn read" aria-expanded="false" aria-controls="necklace">Full story</button>
+  </li>
+  <li>
+   <button type="button" class="card white">
+    <span class="face front"><span class="art"><img src="/assets/img/opia.svg" alt=""></span><span class="name">Opia</span><span class="line">Photos, pictures, video, music and PDFs in one free app.</span><span class="status">Done</span></span>
+    <span class="face rear" aria-hidden="true"><span class="name">Opia</span><span class="stat"><b>5</b> workspaces in one app</span><span class="stat"><b>₹0</b> what it costs</span><span class="stat"><b>0</b> accounts needed</span><span class="stat"><b>2</b> versions, Windows and Android</span></span>
+   </button>
+   <button type="button" class="btn read" aria-expanded="false" aria-controls="opia">Full story</button>
+  </li>
+ </ul>
+</section>
+<article class="story" id="bossbotix" tabindex="-1">
+<div class="story-side blue"><img src="/assets/img/robot.svg" alt=""></div>
+<div class="prose"><h2>BossBotix</h2>
+<p>BossBotix is FIRST Tech Challenge team #33829, from Don Bosco International School in Mumbai. I helped start it. I'm the Vice Captain, and this season I run construction.</p>
+<h3>What I actually do</h3><p>Last season I barely touched the robot. I ran our social media, spoke to the judges, and helped with demos and classes for younger kids. This season is different: I design parts, build mechanisms, run the build group, and fix whatever broke that day.</p>
+<h3>The first season</h3><p>We won all 12 of our qualifying matches across two events. In Mumbai we came 1st in qualifying, captained the finalist alliance and took 2nd place for the Control Award. At the India Championship we won the Connect Award. We even qualified for an event in Istanbul, but couldn't go because of political unrest.</p>
+<p>We also funded and mentored a brand new team, Team Creation.</p>
+<h3>What broke</h3><p>The rubber bands on our intake snapped in every single match. We never found a clever fix. We just kept putting new ones on.</p>
+<p><a href="https://bossbotix.org">Team website</a> and <a href="https://ftcscout.org/teams/33829?season=2025">every match result</a></p></div>
+</article>
+<article class="story" id="the-rock" tabindex="-1">
+<div class="story-side orange"><img src="/assets/img/rock.svg" alt=""></div>
+<div class="prose"><h2>The Rock</h2>
+<p>I didn't get a phone until I was 14. The alternative was a kids' smartwatch, and they were all tacky, so I never used one.</p>
+<p>So I'm building The Rock. A kid can ask it questions, and call or message their parents. Parents can see where their kid is. There's no screen to get stuck on.</p>
+<h3>Where it's at</h3><p>I'm on the first prototype. Mobile signal and location both passed their first tests in November 2026. Next is sound, and then getting it to answer a question.</p>
+<h3>What broke</h3><p>I bought a battery sold as 2000 mAh. Then I measured it, and it was way too small for that to be possible. My guess is 550 to 700. I sent it back, and now I judge batteries by size and weight, because listings lie.</p>
+<div class="fund"><h3>Help fund it</h3><table><tr><th>What it pays for</th><th>Cost</th></tr><tr><td>Legal and safety help, including children's data rules</td><td>Getting a quote</td></tr><tr><td>Trademark and design filing</td><td>Getting a quote</td></tr><tr><td>10 more test units, at about ₹6,800 each</td><td>About ₹68,000</td></tr><tr><td>Servers</td><td>Getting a quote</td></tr></table>
+<a class="btn" href="mailto:kanisakhpara@gmail.com?subject=The%20Rock">Email me about The Rock</a></div></div>
+</article>
+<article class="story" id="necklace" tabindex="-1">
+<div class="story-side lime"><img src="/assets/img/heart.svg" alt=""></div>
+<div class="prose"><h2>Heart-rate necklace</h2>
+<p>This one started as a school robotics club idea, and I liked it too much to let it end there. I'm building it with Rishi. The idea was mine, and I work on the electronics and the case.</p>
+<p>It's meant to notice when something might be wrong, whether that's danger, a health problem or stress, and check in with you through your phone.</p>
+<h3>Where it's at</h3><p>We have some of the parts and are working towards a first prototype. We want to keep going after the club ends.</p>
+<h3>What's still hard</h3><p>A fast heartbeat can mean you're scared, you're ill, or you're running for a bus. Telling those apart is the whole problem.</p>
+<p>It's a student project, not a medical device.</p>
+<div class="fund"><h3>What we still need</h3><table><tr><th>Part</th><th>Cost</th></tr><tr><td>Battery</td><td>Getting prices</td></tr><tr><td>Case and strap materials</td><td>Getting prices</td></tr><tr><td>Circuit board</td><td>Getting prices</td></tr></table>
+<p>We aren't taking money for this one yet, but parts and advice are very welcome.</p><a class="btn" href="mailto:kanisakhpara@gmail.com?subject=Heart-rate%20necklace">Email me about the necklace</a></div></div>
+</article>
+<article class="story" id="opia" tabindex="-1">
+<div class="story-side white"><img src="/assets/img/opia.svg" alt=""></div>
+<div class="prose"><h2>Opia</h2>
+<p>Adobe costs too much, and I needed those tools for my own photos, videos and posts. So I made my own.</p>
+<p>Opia has five workspaces in one app: photos, layered pictures, video, music and PDFs. Everything stays on your own computer. No account, no uploads, no subscription.</p>
+<h3>What I did</h3><p>I decided what to build, designed how it looks, named it, and tested it until it stopped falling over. Built with Claude Code.</p>
+<h3>The part I like</h3><p>Every workspace has a Beginner mode with just the essentials, and an Advanced mode with everything. The music one is made for people who can't read music.</p>
+<h3>What broke</h3><p>Bugs kept coming back, because fixing one thing broke another. Then came the harder part: getting people to use it.</p>
+<p>Get it for <a href="https://kanisakhpara-devs.github.io/Opia-for-Windows/">Windows</a> or <a href="https://kanisakhpara-devs.github.io/Opia-for-Android/">Android</a>, or see the <a href="https://github.com/kanisakhpara-devs/Opia-for-Windows">code</a></p></div>
+</article>
+<h2>Also on my desk</h2>
+<ul class="small">
+ <li><h3>SimBot</h3><p>A CAD simulator for FTC robots.</p><span class="status">Planning</span></li>
+ <li><h3>POV Hologram AI Companion</h3><p>A spinning hologram display with an AI companion.</p><span class="status">Building</span></li>
+ <li><h3>Emotive voice app</h3><p>Makes expressive speech on your own computer.</p><span class="status">Building</span></li>
+ <li><h3>Dollop</h3><p>A paint mixing app.</p><span class="status">Planning</span></li>
+ <li><h3>The Walk to Paris</h3><p>A novel.</p><span class="status">Building</span></li>
+ <li><h3>AP Computer Science Principles</h3><p>A course, but I made it a project.</p><span class="status">Building</span></li>
+</ul>
+</div>
 </main>
 </body>
 </html>

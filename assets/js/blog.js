@@ -1,28 +1,24 @@
-const box = document.querySelector('.timeline'), list = box.querySelector('ol'), svg = box.querySelector('svg'), note = document.querySelector('#blog-status');
 const make = (tag, text) => { const e = document.createElement(tag); e.textContent = text; return e; };
-
-function join() { // draw the line from star to star
- const at = box.getBoundingClientRect();
- const stars = [...list.children].map(li => { const r = li.getBoundingClientRect(); return [r.left - at.left + 7, r.top - at.top + 17]; });
- // go straight down past the text, then across to the next star
- const points = stars.flatMap(([x, y], i) => i ? [[stars[i - 1][0], y - 50], [x, y]] : [[x, y]]);
- const line = document.createElementNS('http://www.w3.org/2000/svg', 'polyline');
- line.setAttribute('points', points.join(' ')); line.setAttribute('fill', 'none'); line.setAttribute('stroke', '#5566b5');
- svg.replaceChildren(line);
-}
+const day = date => { const t = make('time', new Date(date + 'T00:00').toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric'})); t.dateTime = date; return t; };
+const list = document.querySelector('#posts'), spot = document.querySelector('#post'), note = document.querySelector('#blog-status');
 
 fetch('/assets/data/posts.json').then(r => { if (!r.ok) throw Error(); return r.json(); }).then(posts => {
- posts.sort((a, b) => a.date.localeCompare(b.date)); // oldest first
- list.replaceChildren(...posts.map(p => {
-  const li = document.createElement('li'), h = document.createElement('h2'), a = make('a', p.title);
-  a.href = '/post.html?id=' + p.id; h.append(a);
-  const t = make('time', new Date(p.date + 'T00:00').toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric'}));
-  t.dateTime = p.date;
-  li.append(h, t, ...(p.summary ? [make('p', p.summary)] : []));
-  return li;
- }));
- const next = document.createElement('li'); next.className = 'next'; next.append(make('p', 'The next one goes here.')); list.append(next);
- [...list.children].forEach((li, i) => li.style.setProperty('--x', [0, 220, 90, 320][i % 4] + 'px'));
- note.textContent = 'Oldest at the top, newest at the bottom.';
- join(); document.fonts.ready.then(join); addEventListener('resize', join);
-}).catch(() => { note.textContent = "The posts didn't load. Refresh the page to try again."; });
+ if (list) {
+  posts.sort((a, b) => b.date.localeCompare(a.date) || b.saved - a.saved);
+  list.replaceChildren(...posts.map(p => {
+   const li = document.createElement('li'), a = document.createElement('a');
+   a.href = '/post?id=' + p.id;
+   a.append(make('h2', p.title), ...(p.summary ? [make('p', p.summary)] : []), day(p.date));
+   li.append(a);
+   return li;
+  }));
+  note.textContent = posts.length ? 'What I built, what broke, and what I think about it.' : 'No posts yet. The first one is on its way.';
+  return;
+ }
+ const p = posts.find(x => x.id === new URLSearchParams(location.search).get('id'));
+ if (!p) return spot.replaceChildren(make('h1', 'Absolutely nothing came up.'), make('p', "This post doesn't exist, or it was removed."));
+ document.title = p.title + ', Kanishq';
+ const body = document.createElement('div'); body.className = 'prose';
+ body.innerHTML = p.body; // cleaned by the worker when it was saved, and _headers blocks inline scripts
+ spot.replaceChildren(make('h1', p.title), day(p.date), body);
+}).catch(() => (note || spot).replaceChildren(make('span', "This didn't load. Refresh the page to try again.")));

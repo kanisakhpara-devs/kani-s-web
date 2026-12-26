@@ -1,6 +1,6 @@
 const $ = (s) => document.querySelector(s);
 const screens = ["login", "posts", "write"];
-const body = $("#body"), fields = ["title", "date", "summary", "words"];
+const body = $("#body"), fields = ["title", "date", "summary"];
 const DRAFT = "kani-blog-draft";
 let current = null; // the post being edited, or null for a new one
 let dirty = false;
@@ -46,7 +46,7 @@ async function list() {
   posts.sort((a, b) => b.date.localeCompare(a.date));
   $("#post-list").replaceChildren(...posts.map((p) => {
     const li = document.createElement("li"), h = document.createElement("h2"), b = document.createElement("button"), t = document.createElement("small");
-    b.type = "button"; b.className = "plain"; b.textContent = p.title; b.onclick = () => open(p);
+    b.type = "button"; b.className = "link"; b.textContent = p.title; b.onclick = () => open(p);
     t.textContent = p.date; h.append(b); li.append(h, t);
     return li;
   }));
