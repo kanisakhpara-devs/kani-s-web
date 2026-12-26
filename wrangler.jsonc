@@ -1,0 +1,15 @@
+// Cloudflare config. The site is static files; worker/index.js only handles /admin/api/*.
+{
+  "name": "kanis-web",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "keep_vars": true, // keep what's set in the Cloudflare dashboard when the site redeploys
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/admin/api/*"]
+  },
+  // EDIT ME if the GitHub repository gets a different name
+  "vars": { "GITHUB_REPO": "kanisakhpara-devs/kani-s-web" }
+}

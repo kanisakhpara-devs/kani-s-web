@@ -1,0 +1,12 @@
+worker
+wrangler.jsonc
+tools
+node_modules
+README.md
+.git
+.gitignore
+.assetsignore
+.dev.vars
+.dev.vars*
+.wrangler
+.claude

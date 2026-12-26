@@ -1,0 +1,19 @@
+/* only what the editor adds to assets/css/style.css */
+button{padding:10px 18px}
+.plain{background:none;color:var(--link);text-decoration:underline;padding:4px 0;font-weight:400}
+header .plain{margin-left:auto}
+form{display:block}
+label,.label{display:block;font-weight:700;margin:18px 0 6px}
+input{border-right:1px solid var(--edge);width:100%}
+.help{color:var(--soft);font-size:.95rem;margin-top:4px}
+.row{display:flex;gap:14px;align-items:center}
+.end{justify-content:flex-end;margin-top:20px}
+.tools{display:flex;flex-wrap:wrap;gap:6px;position:sticky;top:46px;z-index:2;padding:10px 0;background:#18225a}
+.tools button{font-weight:400;padding:5px 10px;background:var(--field);color:#fff;border:1px solid var(--edge)}
+.tools button:hover{background:var(--bar)}
+#body{min-height:320px;padding:18px;border:1px solid var(--edge);background:#18225a}
+#body img{cursor:default}
+#message:not(:empty){padding:12px 14px;border:1px solid #ffe9b0;margin-bottom:16px}
+dialog{margin:auto;width:min(440px,calc(100vw - 32px));padding:22px;background:var(--box);color:#fff;border:1px solid var(--edge)}
+dialog::backdrop{background:#080d28b3}
+dialog label{margin-top:0}

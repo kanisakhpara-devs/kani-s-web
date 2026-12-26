@@ -1,0 +1,11 @@
+[
+ {
+  "id": "2026-12-26-how-this-site-got-made",
+  "date": "2026-12-26",
+  "title": "How this site got made",
+  "summary": "A guessing game, three rejected designs and about 200 topics.",
+  "words": "building this site website web design portfolio software programming",
+  "body": "<p>Most portfolio websites are a big photo, three boxes and a contact button. I wanted something people would actually poke around in.</p><h2>It started as a guessing game</h2><p>I didn't tell Claude what I wanted to build. I made it guess. It took 14 questions, including seven wrong ones in a row, to work out that I wanted a portfolio.</p><h2>Then I turned down three designs</h2><p>The first ideas were a desk with cards you could drag, a stack of layers that pulled apart, and giant text. They were fine. But what I really wanted was Wikipedia: a search box in the middle, with lines running out to about 200 topics.</p><p>Some of those topics are things I do. Some are things I might do one day. The rest are things like medieval bread law, and those just tell you that absolutely nothing came up.</p><h2>Why it's a night sky</h2><p>We made two versions, one that looked like Wikipedia and one that looked like a star map. The star map won. Click a topic and it lights up the path back to the middle, so you can find out that robotics competitions and competitive moss identification are closer than you'd think.</p><h2>Who did what</h2><p>The idea, the choices and the bad topics I approved are mine. Claude wrote the code. I also answered a frankly unreasonable number of multiple choice questions.</p><p>Now go and search for something stupid.</p>",
+  "saved": 1
+ }
+]

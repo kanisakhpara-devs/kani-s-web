@@ -1,0 +1,4 @@
+# Copy to .dev.vars to try the editor on this computer (see README). These values are only for local testing.
+ADMIN_SECRET=local-testing-only-secret
+GITHUB_TOKEN=not-a-real-token
+GITHUB_API=http://127.0.0.1:8799

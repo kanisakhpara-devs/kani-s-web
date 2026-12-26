@@ -1,0 +1,4 @@
+{"version":"0.0.1","configurations":[
+ {"name":"pretend-github","runtimeExecutable":"node","runtimeArgs":["tools/local-github.mjs"],"port":8799},
+ {"name":"site","runtimeExecutable":"npx","runtimeArgs":["wrangler","dev","--port","8787"],"port":8787}
+]}

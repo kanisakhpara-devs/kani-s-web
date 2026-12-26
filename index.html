@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanishq Sakhpara</title>
+<meta name="description" content="Search anything about Kanishq: robots, gadgets, software and a lot of nonsense.">
+<meta name="theme-color" content="#121a45">
+<link rel="icon" href="/assets/img/star.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script defer src="/assets/js/stars.js"></script>
+<script defer src="/assets/js/data.js"></script>
+<script defer src="/assets/js/web.js"></script>
+</head>
+<body class="home">
+<canvas id="stars" aria-hidden="true"></canvas>
+<header>
+<nav aria-label="Main">
+ <a class="home-link" href="/">Kanishq</a>
+ <a href="/projects.html">Projects</a>
+ <a href="/blog.html">Blog</a>
+ <a href="/awards.html">Awards and activities</a>
+ <a href="/sponsor.html">Sponsor us</a>
+ <a href="/about.html">About</a>
+ <a href="/contact.html">Contact</a>
+</nav>
+</header>
+<div id="view"><div id="web">
+ <svg aria-hidden="true"></svg>
+ <main>
+  <h1>Kanishq</h1>
+  <p>I build robots, gadgets and software, and I'm writing a novel.</p>
+  <form role="search">
+   <input id="q" type="search" list="all" autocomplete="off" placeholder="Search anything" aria-label="Search anything about Kanishq">
+   <button>Search</button>
+  </form>
+  <datalist id="all"></datalist>
+  <div id="results" aria-live="polite"></div>
+ </main>
+</div></div>
+</body>
+</html>
